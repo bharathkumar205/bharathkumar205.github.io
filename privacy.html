@@ -1,66 +1,107 @@
 <!doctype html>
-<!-- TODO before release: Check the diagnostics statement and the in-game Privacy options button.
-     Replace the AdMob publisher ID placeholder in app-ads.txt. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn what data Little Saga Studio and Google handle when you play Cube Slide: Saga 3D and how to manage your privacy choices.">
+  <meta name="theme-color" content="#6B4E8F">
   <title>Privacy Policy | Cube Slide: Saga 3D</title>
-  <meta name="description" content="How Saga and Google services handle data in Cube Slide: Saga 3D.">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap site-header">
     <nav aria-label="Main navigation">
-      <a href="/">Home</a>
-      <a href="/privacy.html" aria-current="page">Privacy</a>
-      <a href="/terms.html">Terms</a>
-      <a href="/support.html">Support</a>
-      <a href="/delete-data.html">Delete data</a>
+      <ul class="site-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="delete-data.html">Delete data</a></li>
+      </ul>
     </nav>
   </header>
-  <main class="panel">
-    <h1>Privacy Policy</h1>
-    <p>Last updated <time datetime="2026-12-12">December 12, 2026</time></p>
-    <h2>Who we are</h2>
-    <p>Saga is the developer and data controller for the Android app Cube Slide: Saga 3D (com.studiolittlesaga.cubeslide). For privacy questions, email <a href="mailto:studiolittlesaga@gmail.com">studiolittlesaga@gmail.com</a>.</p>
-    <h2>What data is handled</h2>
-    <h3>On your device</h3>
-    <p>The game stores progress, settings, purchase state, and timers locally so you can play offline. Saga does not receive these local records.</p>
-    <h3>Optional cloud saves</h3>
-    <p>If you sign in, Google Play Games handles your player ID, display name, and saved-game data to back up your progress and restore it across devices. Saga does not run a separate account system or server.</p>
-    <h3>Advertising</h3>
-    <p>Google AdMob may collect your advertising ID, device and app information, IP address, and approximate location to serve and measure ads. Personalized ads depend on your consent choices.</p>
-    <h3>Purchases</h3>
-    <p>Google Play processes in-app purchases. The game receives purchase confirmation to deliver your items. Saga does not receive your payment details.</p>
-    <!-- TODO: Include a diagnostics disclosure only if the SDKs in the released app collect it. -->
-    <p>If a Google SDK used by the game collects crash or diagnostic data, Google may use that data to identify crashes and investigate technical problems.</p>
-    <h2>Advertising choices</h2>
-    <p>Where required, Google’s consent form appears when you first launch the game. To change your choices later, open <strong>Privacy options</strong> in the game’s Settings where available.</p>
-    <!-- TODO: Verify the Privacy options button and its location in the released app. -->
-    <h2>Google services</h2>
-    <ul>
-      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-      <li><a href="https://support.google.com/admob/answer/10022365">Google AdMob and publisher policies</a></li>
-      <li><a href="https://support.google.com/googleplay/topic/9167073">Google Play Games Help</a></li>
-      <li><a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a></li>
-    </ul>
-    <h2>Retention, security, and transfers</h2>
-    <p>Local records stay on your device until you clear them or uninstall the game. Google handles retention and security for data it processes under its own policies. Google may process data in countries outside the one where you live.</p>
-    <h2>Children</h2>
-    <p>The game is intended for ages 13 and up. Saga does not knowingly collect personal data from children under 13. If you believe we received such data, contact us so we can remove it.</p>
-    <h2>Your privacy rights</h2>
-    <p>Depending on where you live, you may have the right to access, correct, or delete personal data. Under the EU and UK GDPR, you can withdraw consent when processing relies on it. Under California’s CCPA, as amended by the CPRA, eligible residents may also have the right to opt out of the sale or sharing of personal information where applicable.</p>
-    <p>Email us to make a request or see <a href="/delete-data.html">how to delete your data</a>.</p>
-    <h2>Changes to this policy</h2>
-    <p>We may update this policy and will revise the date above when we do.</p>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="page-intro">
+      <h1>Privacy Policy</h1>
+      <p>Cube Slide: Saga 3D · Last updated December 23, 2026</p>
+    </div>
+
+    <article class="card">
+      <section>
+        <h2>Who we are</h2>
+        <p>Little Saga Studio is the developer and data controller for the Android app Cube Slide: Saga 3D (com.studiolittlesaga.cubeslide). For privacy questions or requests, email <a href="mailto:studiolittlesaga@gmail.com">studiolittlesaga@gmail.com</a>.</p>
+      </section>
+
+      <section>
+        <h2>What data is handled</h2>
+        <h3>On your device</h3>
+      <p>The game works offline and stores progress, a profile name and avatar, settings, purchase receipts, timers and a random installation ID on your device. Little Saga Studio does not receive those local records.</p>
+      <h3>Optional Play Games sign-in</h3>
+      <p>In versions that offer Play Games sign-in, you can choose to connect. If you do, Google Play Games handles your player ID, display name and saved-game data to identify your profile and back up your progress. Little Saga Studio has no separate player account system or game server.</p>
+      <h3>Advertising</h3>
+      <p>Google AdMob serves rewarded ads, interstitial ads and banners, with ad content rated Teen or lower. AdMob may collect your advertising ID, device and app information, IP address, approximate location and ad interactions to deliver and measure ads and prevent fraud. Where consent is required, personalized ads depend on your choice.</p>
+      <p>The game uses no separate analytics or crash reporting service. The Google SDKs in the game may collect their own diagnostic information, such as crash logs and performance data.</p>
+      <h3>Purchases</h3>
+      <p>Google Play processes in-app purchases. We receive purchase confirmation so the game can deliver or restore eligible items. Little Saga Studio does not receive your payment details.</p>
+      <h3>Reviews</h3>
+      <p>If you rate or review the game, Google Play collects and publishes the review.</p>
+      <h3>Support emails</h3>
+      <p>If you email us, we receive your email address and message. The email the game prepares for you also includes the app version and build, device model, Android version, language, player ID (the random installation ID, or your Play Games ID if you connected Play Games) and the product ID of your last purchase. You can review and remove these details before you send it. We keep support emails as needed to handle your request and meet legal obligations.</p>
+      </section>
+
+      <section>
+        <h2>Advertising consent</h2>
+        <p>In regions where a privacy notice or consent is required, the game uses Google’s User Messaging Platform (UMP) to show the form at first launch when it can connect. This includes applicable EU, UK and California privacy choices.</p>
+      <p>Where these choices apply, open <strong>Settings &gt; Privacy &gt; Manage Ad Consent</strong> in the game to change or withdraw them. You can also email Little Saga Studio for help.</p>
+      </section>
+
+      <section>
+        <h2>Google services and policies</h2>
+        <ul>
+        <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites">Google advertising and partner apps</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">AdMob SDK data disclosure</a></li>
+        <li><a href="https://support.google.com/googleplay/answer/9130646">Google Play Games data controls</a></li>
+        <li><a href="https://play.google.com/intl/en_us/about/play-terms/">Google Play Terms of Service</a></li>
+      </ul>
+      </section>
+
+      <section>
+        <h2>Retention, security and international transfers</h2>
+        <p>Local data stays on your device until you clear it or uninstall the game. Google’s retention policies apply to the data it handles, including purchase records and Play Games data. See <a href="delete-data.html">Delete data</a> for your options.</p>
+      <p>Protect access to your device and Google Account to help keep your data secure. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> describes Google’s safeguards and how it may process data outside your country.</p>
+      </section>
+
+      <section>
+        <h2>Children</h2>
+        <p>Cube Slide: Saga 3D is for ages 13 and up and is not directed to children under 13. Little Saga Studio does not knowingly collect personal data from children under 13. Email us if you believe a child under 13 has provided personal data so we can help remove it.</p>
+      </section>
+
+      <section>
+        <h2>Your privacy rights</h2>
+        <p>Depending on where you live, you may have rights to access, correct or delete personal data and withdraw consent. In the EU and UK, GDPR rights may also include data portability, restricting or objecting to processing, and complaining to your data protection authority.</p>
+      <p>In California, the CCPA as amended by the CPRA may give you rights to know what personal information is collected and shared, correct or delete it, opt out of its sale or sharing, limit certain uses of sensitive personal information, and exercise these rights without discrimination.</p>
+      <p>Email Little Saga Studio to make a request or visit <a href="delete-data.html">Delete data</a>. For data held by Google, you can also use <a href="https://myaccount.google.com/data-and-privacy">your Google Account privacy controls</a>.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>We’ll post updates on this page and revise the date at the top.</p>
+      </section>
+    </article>
   </main>
-  <footer class="site-footer">
-    <span>Saga</span>
-    <a href="/privacy.html">Privacy</a>
-    <a href="/terms.html">Terms</a>
-    <a href="/support.html">Support</a>
-    <a href="/delete-data.html">Delete data</a>
+
+  <footer class="wrap site-footer">
+    <p>© Little Saga Studio</p>
+    <nav aria-label="Footer navigation">
+      <ul class="site-links">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="delete-data.html">Delete data</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>
